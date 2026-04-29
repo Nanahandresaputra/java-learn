@@ -59,6 +59,14 @@ public class PengenalanApp {
         System.out.println(userAdmin2.name); // nilai name akan tetap Mark bukan Budi
         System.out.println(userAdmin2.age);
 
+        // this keyword
+        // solusi dari variable shadowing :: kata kunci this untuk mengakses object saat intansiasi
+        PersonThisKeyword userOperator = new PersonThisKeyword("Bahlil", "Jakarta");
+
+        System.out.println("--- this keyword ---");
+        System.out.println(userOperator.name);
+        System.out.println(userOperator.sayHello("Johan"));
+
 
 
     }
