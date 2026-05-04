@@ -43,6 +43,12 @@ public class InheritanceApp {
         toyota.carInfo();
         toyota.carBrandInfo();
 
+        // =========== Super Constructor
+        // :: kemampuan untuk mengakses constructor dari class parent nya => syarat nya harus didalam constructur childnya
+        ManagerThree manager3 = new ManagerThree("Johan");
 
+        System.out.println("--- super constructor ---");
+        manager3.sayHello();
+    
     }
 }
