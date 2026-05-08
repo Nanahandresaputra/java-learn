@@ -1,4 +1,4 @@
-package classDetail;
+package oop.classDetail;
 
 class Company {
 

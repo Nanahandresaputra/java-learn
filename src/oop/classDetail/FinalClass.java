@@ -1,4 +1,4 @@
-package classDetail;
+package oop.classDetail;
 
 // perbandingan menggunakan final class dan tidak
 class MetaSocialMedia {

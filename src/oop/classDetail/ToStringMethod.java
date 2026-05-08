@@ -1,4 +1,4 @@
-package classDetail;
+package oop.classDetail;
 
 // toString() => method bawaan dari object untuk mempresentasikan object sebagai string
 
@@ -23,4 +23,4 @@ class ToStringMethodOverride {
     public String toString(){
         return "Object name is " + this.objName;
     }
-}
+}   

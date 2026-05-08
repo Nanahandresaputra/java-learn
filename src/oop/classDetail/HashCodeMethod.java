@@ -1,4 +1,4 @@
-package classDetail;
+package oop.classDetail;
 
 // hashCode() => method bawaan dari object untuk mempresentasikan object sebagai integer
 

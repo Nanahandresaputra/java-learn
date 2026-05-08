@@ -1,4 +1,4 @@
-package classDetail;
+package oop.classDetail;
 
 // perbandingnan antara menggunakan final method dan tidak
 class SocialMedia {
